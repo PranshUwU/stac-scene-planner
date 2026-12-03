@@ -1,0 +1,23 @@
+{
+  "sites": {
+    "west": [
+      -76.05,
+      42.1
+    ],
+    "central": [
+      -75.95,
+      42.1
+    ],
+    "east": [
+      -75.82,
+      42.1
+    ]
+  },
+  "months": [
+    "2026-06",
+    "2026-07"
+  ],
+  "asset_key": "reflectance",
+  "max_cloud_percent": 40,
+  "budget_bytes": 4000000
+}

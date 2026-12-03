@@ -1,0 +1,462 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jun-west-01",
+      "bbox": [
+        -76.1,
+        42.0,
+        -76.0,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -76.0,
+              42.0
+            ],
+            [
+              -76.0,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-06-01T15:00:00Z",
+        "eo:cloud_cover": 0
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jun-west-01.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 1000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jun-west-09",
+      "bbox": [
+        -76.1,
+        42.0,
+        -76.0,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -76.0,
+              42.0
+            ],
+            [
+              -76.0,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-06-09T15:00:00Z",
+        "eo:cloud_cover": 1
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jun-west-09.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 1000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jul-west-03",
+      "bbox": [
+        -76.1,
+        42.0,
+        -76.0,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -76.0,
+              42.0
+            ],
+            [
+              -76.0,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-07-03T15:00:00Z",
+        "eo:cloud_cover": 2
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jul-west-03.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 1000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jul-west-11",
+      "bbox": [
+        -76.1,
+        42.0,
+        -76.0,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -76.0,
+              42.0
+            ],
+            [
+              -76.0,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-07-11T15:00:00Z",
+        "eo:cloud_cover": 3
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jul-west-11.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 1000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jun-corridor",
+      "bbox": [
+        -76.1,
+        42.0,
+        -75.7,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -75.7,
+              42.0
+            ],
+            [
+              -75.7,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-06-12T15:00:00Z",
+        "eo:cloud_cover": 10
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jun-corridor.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 2000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jul-corridor",
+      "bbox": [
+        -76.1,
+        42.0,
+        -75.7,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -75.7,
+              42.0
+            ],
+            [
+              -75.7,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-07-12T15:00:00Z",
+        "eo:cloud_cover": 16
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jul-corridor.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 2000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "jul-overcast",
+      "bbox": [
+        -76.1,
+        42.0,
+        -75.7,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -75.7,
+              42.0
+            ],
+            [
+              -75.7,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-07-14T15:00:00Z",
+        "eo:cloud_cover": 78
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/jul-overcast.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 1000000
+        }
+      }
+    },
+    {
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "type": "Feature",
+      "id": "aug-corridor",
+      "bbox": [
+        -76.1,
+        42.0,
+        -75.7,
+        42.2
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.1,
+              42.0
+            ],
+            [
+              -75.7,
+              42.0
+            ],
+            [
+              -75.7,
+              42.2
+            ],
+            [
+              -76.1,
+              42.2
+            ],
+            [
+              -76.1,
+              42.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2026-08-03T15:00:00Z",
+        "eo:cloud_cover": 4
+      },
+      "links": [],
+      "assets": {
+        "reflectance": {
+          "href": "https://example.invalid/aug-corridor.tif",
+          "roles": [
+            "data"
+          ],
+          "type": "image/tiff",
+          "file:size": 2000000
+        }
+      }
+    }
+  ],
+  "links": []
+}
